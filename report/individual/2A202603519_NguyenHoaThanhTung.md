@@ -6,7 +6,7 @@
 |---|---|
 | Họ và tên | Nguyễn Hoa Thanh Tùng |
 | MSSV | 2A202603519 |
-| Lớp | K5-L34-Track2 |
+| Lớp | K5-L3L4-Track2 |
 | Repo bài nộp và commit cuối | https://github.com/blueT52Hz/K5-L3L4-Track2-DAY18-NguyenHoaThanhTung-2A202603519-Data-Pipelines |
 | Commit chứa mã và log kiểm thử | `c1cc3c4` |
 | Môi trường CP0 | Windows, Python 3.12.5, pytest 8.4.2 |
